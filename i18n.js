@@ -127,6 +127,15 @@
     'changelog.entry.3.l1': 'Updated Windows setup installer',
     'changelog.entry.3.l2': 'Simplified model configuration (see QBuilder tutorial)',
     'changelog.entry.3.l3': 'Publishing flow interaction polish',
+    // changelog entry 4 (EN)
+    'changelog.entry.4.date': "2026 · 12",
+    'changelog.entry.4.title': "QBuilder v1.3.3 released, plus a site refresh and a nav fix",
+    'changelog.entry.4.desc': "The desktop installer moves to v1.3.3 (Windows). The homepage headline is now 「turn your knowledge into a money-making AI Agent」, and the navigation no longer squeezes at mid-range window widths.",
+    'changelog.entry.4.l1': "Windows installer updated to v1.3.3",
+    'changelog.entry.4.l2': "Homepage headline changed to 「turn your knowledge into a money-making AI Agent」, with type size retuned",
+    'changelog.entry.4.l3': "Navigation responsiveness fixed: the burger breakpoint moves to 820px, and narrow-screen dropdowns now open on click",
+    'changelog.entry.4.l4': "GA4 + Baidu analytics across the site (consolidated into analytics.js, enabled after consent)",
+
 
     // ===== 100-creators.html =====
     '100c.meta.title': 'QUSEIT 100 Creators Program — Turn your expertise into an AI agent',
@@ -780,6 +789,15 @@
     'changelog.entry.3.l1': 'Windows setup 安装包更新',
     'changelog.entry.3.l2': '模型配置流程简化(详见 QBuilder 教程)',
     'changelog.entry.3.l3': '发布流程的若干交互优化',
+    // changelog entry 4 (zh)
+    'changelog.entry.4.date': "2026 · 12",
+    'changelog.entry.4.title': "QBuilder v1.3.3 发布,官网改版与导航响应式修复",
+    'changelog.entry.4.desc': "桌面端安装包更新到 v1.3.3(Windows);官网首页主标题改为「把知识变成能赚钱的「AI 智能体」」,并修复了导航在中等宽度下的挤压问题。",
+    'changelog.entry.4.l1': "Windows 安装包更新至 v1.3.3",
+    'changelog.entry.4.l2': "首页主标题改为「把知识变成能赚钱的「AI 智能体」」,字号同步调整",
+    'changelog.entry.4.l3': "导航响应式修复:汉堡菜单断点提前到 820px,窄屏下拉改为点击展开",
+    'changelog.entry.4.l4': "全站接入 GA4 + 百度统计(统一 analytics.js,需用户同意后启用)",
+
 
     // ===== 100-creators.html =====
     '100c.meta.title': 'QUSEIT 100 创作者计划 — 把你的技能变成 AI 智能体',
